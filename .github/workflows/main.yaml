@@ -11,8 +11,7 @@ jobs:
               run: docker build -t cwvj-flask-app:v1.0.0 .
             
             - name: Run container
-              run:  docker run -d -p 5000:5000 --name cwvj-flask-app:v1.0.0
-
+              run: docker run -d -p 5000:5000 --name cwvj-flask-container cwvj-flask-app:v1.0.0
             - name: Smoke Test
               run: | 
                 sleep 5
